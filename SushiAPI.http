@@ -1,0 +1,6 @@
+@SushiAPI_HostAddress = http://localhost:5021
+
+GET {{SushiAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
